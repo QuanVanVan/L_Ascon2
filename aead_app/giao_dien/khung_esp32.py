@@ -227,7 +227,7 @@ class KhungEsp32(ttk.Frame):
         results, ok = result
         t = self.self_tree
         t.delete(*t.get_children())
-        for f in results:                       # RESULT,KB1,ascon,PASS,1089/1089,...
+        for f in results:                       
             kb, layer, st, n = f[1], f[2], f[3], f[4]
             t.insert("", "end", values=(kb, SELFTEST_NAMES.get(kb, kb), LAYERS[layer].title if layer in LAYERS else layer, n, "ĐẠT" if st == "PASS" else "KHÔNG ĐẠT"), tags=("ok" if st == "PASS" else "fail",))
         self.self_sum.configure(text=("TẤT CẢ ĐẠT" if ok else "CÓ KIỂM TRA KHÔNG ĐẠT") + " (%d kiểm tra)" % len(results), foreground=GREEN if ok else RED)
