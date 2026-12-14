@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Thư viện bên thứ ba: cài bằng pip (xem README, requirements.txt)
+aead_app/third_party/
+
+# PlatformIO / VS Code
+.pio/
+.vscode/
+
+.github/modernize/
+**/.github/modernize/
