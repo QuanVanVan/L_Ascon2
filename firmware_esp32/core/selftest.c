@@ -149,7 +149,6 @@ int selftest_kb3(int layer)
             rng_fill(ad, al);
             rng_fill(pt, ml);
             cl = aead_encrypt(layer, ct, pt, ml, ad, al, npub, key);
-            /* (1) giải mã đúng bản rõ */
             total++;
             good += !aead_decrypt(layer, back, ct, cl, ad, al, npub, key) && !memcmp(back, pt, ml);
             for (int e = 0; e < 2; e++) {
