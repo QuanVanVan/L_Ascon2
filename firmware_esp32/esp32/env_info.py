@@ -11,4 +11,4 @@ info = {
 }
 for k, v in info.items():
     print("ENV,%s,%s" % (k.lower().replace("pio_", "esp32_"), v))
-    env.Append(CPPDEFINES=[(k, env.StringifyMacro(v))])  # noqa: F821
+    env.Append(CPPDEFINES=[(k, env.StringifyMacro(v))])  
