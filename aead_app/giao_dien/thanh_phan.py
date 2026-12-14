@@ -169,7 +169,7 @@ class ViecNen:
     def _chay(self, viec):
         try:
             viec(self.q.put)
-        except Exception as e:  # noqa: BLE001 - báo lỗi ra giao diện thay vì mất im lặng
+        except Exception as e:  
             self.q.put(("error", "%s: %s" % (type(e).__name__, e)))
         self.q.put(("__done__",))
 
